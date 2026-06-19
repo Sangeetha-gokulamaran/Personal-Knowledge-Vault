@@ -33,6 +33,27 @@ public void displayNote()
   }
 }
 
+//method to delete notes
+
+public void deleteNote(int id)
+{
+    Iterator<Note> itr = notes.iterator();
+
+    while(itr.hasNext())
+    {
+        Note n = itr.next();
+
+        if(n.get_Id() == id)
+        {
+            itr.remove();
+            System.out.println("Note Deleted Successfully!");
+            return;
+        }
+    }
+
+    System.out.println("Note Not Found!");
+}
+
 
 
 

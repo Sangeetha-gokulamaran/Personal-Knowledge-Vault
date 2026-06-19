@@ -23,7 +23,8 @@ public class Main
       System.out.println("\n===== PERSONAL KNOWLEDGE VAULT =====");
       System.out.println("1. Add Note");
       System.out.println("2. View Notes");
-      System.out.println("3. Exit"); 
+      System.out.println("3. Delete Notes");
+      System.out.println("4. Exit"); 
 
        //READ USER CHOICE
 
@@ -57,11 +58,19 @@ public class Main
     case 2:
       user.displayNote();
 
-      System.out.println("---------------------------");
+      System.out.println("----------------------------------------");
+      break;
+
+    case 3:
+      System.out.println("Enter note Id to delete : ");
+      int deleteId = sc.nextInt();
+      sc.nextLine();
+
+      user.deleteNote(deleteId);
       break;
       
 
-    case 3:
+    case 4:
       System.out.println("Thank you for using Personal Knowledge Vault");
         System.exit(0);
 
