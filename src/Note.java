@@ -41,5 +41,22 @@ public class Note
     {
       return description;
     }
+
+    //CREATING SETTERS
+
+    public void set_Title(String title)
+{
+    this.title = title;
+}
+
+public void set_Category(String category)
+{
+    this.category = category;
+}
+
+public void set_Description(String description)
+{
+    this.description = description;
+}
   
 }

@@ -24,7 +24,10 @@ public class Main
       System.out.println("1. Add Note");
       System.out.println("2. View Notes");
       System.out.println("3. Delete Notes");
-      System.out.println("4. Exit"); 
+      System.out.println("4. Search Notes");
+      System.out.println("5. Update Notes");
+      System.out.println("6. Exit");
+       
 
        //READ USER CHOICE
 
@@ -68,9 +71,36 @@ public class Main
 
       user.deleteNote(deleteId);
       break;
-      
 
     case 4:
+      System.out.println("Enter Title to Search : ");
+      String searchTitle = sc.nextLine();
+
+      user.searchNote(searchTitle);
+      break;
+
+    case 5:
+      
+
+    System.out.print("Enter Note ID to Update : ");
+    int updateId = sc.nextInt();
+    sc.nextLine();
+
+    System.out.print("Enter New Title : ");
+    String newTitle = sc.nextLine();
+
+    System.out.print("Enter New Category : ");
+    String newCategory = sc.nextLine();
+
+    System.out.print("Enter New Description : ");
+    String newDescription = sc.nextLine();
+
+    user.updateNote(updateId,newTitle,newCategory,newDescription);
+
+    break;
+      
+
+    case 6:
       System.out.println("Thank you for using Personal Knowledge Vault");
         System.exit(0);
 
